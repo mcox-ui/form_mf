@@ -1,7 +1,16 @@
 form {
     background-color: pink;
     width: 350px;
-    padding: 20px 10px;
+    padding: 20px 15px;
     border-radius: 15px;
     margin: 20px auto;
+}
+
+img {
+    width: 300px;
+}
+
+.contenedor_padre {
+    display: flex;
+
 }
