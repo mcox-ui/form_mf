@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Web forms</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <h1>Web form - Unidad 4</h1>
     <hr>
@@ -14,13 +16,32 @@
 
         <label for="nombre">Su nombre:</label>
         <br>
-        <input id="nombre" type="text" name="nombre_usuario">
+        <input id="nombre" type="text" name="nombre_usuario" placeholder="Ingrese su nombre" autofocus>
 
         <br>
-
+        <!-- Label relacion exacta -->
         <label for="apellido">Su apellido</label>
         <br>
-        <input id="apellido" type="text" name="su_apellido">
+        <input id="apellido" type="text" name="su_apellido" placeholder="Ingrese su apellido">
+
+        <!-- Label Anidación -->
+        <br>
+        <br>
+        <label>
+            DNI:
+            <input type="number" name="dni_usuario" placeholder="Ingrese su DNI sin puntos ni espacios" required>
+        </label>
+        <br>
+        <label>
+            Clave secreta
+            <input type="password" placeholder="········" required minlength="4" maxlength="12" name="clave_secreta">
+        </label>
+
+        <!-- Email patern -->
+        <label for="email">Correo Electrónico:</label>
+        <br>
+        <input type="email" id="email" name="correo_electronico" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+            title="Por favor, introduce un correo válido (ejemplo: usuario@dominio.com)" required>
 
         <input type="submit" value="Enviar ahora">
 
@@ -28,4 +49,5 @@
 
 
 </body>
+
 </html>
