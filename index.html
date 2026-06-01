@@ -14,35 +14,66 @@
 
     <form action="https://submit-form.com/o8yvhkebT" method="post">
 
-        <label for="nombre">Su nombre:</label>
-        <br>
-        <input id="nombre" type="text" name="nombre_usuario" placeholder="Ingrese su nombre" autofocus>
+        <fieldset>
+            <legend>Datos del cliente</legend>
 
-        <br>
-        <!-- Label relacion exacta -->
-        <label for="apellido">Su apellido</label>
-        <br>
-        <input id="apellido" type="text" name="su_apellido" placeholder="Ingrese su apellido">
+            <label for="nombre">Su nombre:</label>
+            <br>
+            <input id="nombre" type="text" name="nombre_usuario" placeholder="Ingrese su nombre" autofocus>
+            <br>
+            <!-- Label relacion exacta -->
+            <label for="apellido">Su apellido</label>
+            <br>
+            <input id="apellido" type="text" name="su_apellido" placeholder="Ingrese su apellido">
 
-        <!-- Label Anidación -->
-        <br>
-        <br>
-        <label>
-            DNI:
-            <input type="number" name="dni_usuario" placeholder="Ingrese su DNI sin puntos ni espacios" required>
-        </label>
-        <br>
-        <label>
-            Clave secreta
-            <input type="password" placeholder="········" required minlength="4" maxlength="12" name="clave_secreta">
-        </label>
+            <!-- Label Anidación -->
+            <br>
+            <br>
+            <label>
+                DNI:
+                <input type="number" name="dni_usuario" placeholder="Ingrese su DNI sin puntos ni espacios" required>
+            </label>
+            <br>
+            <label>
+                Clave secreta
+                <input type="password" placeholder="········" required minlength="4" maxlength="12"
+                    name="clave_secreta">
+            </label>
 
-        <!-- Email patern -->
-        <label for="email">Correo Electrónico:</label>
-        <br>
-        <input type="email" id="email" name="correo_electronico" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
-            title="Por favor, introduce un correo válido (ejemplo: usuario@dominio.com)" required>
+            <!-- Email patern -->
+            <label for="email">Correo Electrónico:</label>
+            <br>
+            <input type="email" id="email" name="correo_electronico"
+                pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+                title="Por favor, introduce un correo válido (ejemplo: usuario@dominio.com)" required
+                autocomplete="email">
+            <br>
+            <!-- Datalist -->
+            <label for="navegador">Elige tu navegador:</label>
+            <input list="navegadores" id="navegador" name="navegador">
+            <datalist id="navegadores">
+                <option value="Chrome">
+                <option value="Firefox">
+                <option value="Edge">
+            </datalist>
 
+        </fieldset>
+
+        <fieldset>
+            <legend>Datos de su tarjeta</legend>
+            <input type="number" name="numeroTarjeta" placeholder="0000-0000-0000-0000" required>
+            <br>
+            <label>
+                Clave de seguridad:
+                <br>
+                <input type="number" minlength="3" name="clave_seguridad">
+            </label>
+        </fieldset>
+
+        <hr>
+        <textarea id="comentarios" name="comentarios" rows="4" placeholder="Escribe tus comentarios...">
+</textarea>
+        <br>
         <input type="submit" value="Enviar ahora">
 
     </form>
